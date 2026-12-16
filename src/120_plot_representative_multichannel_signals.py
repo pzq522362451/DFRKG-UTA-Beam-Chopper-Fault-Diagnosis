@@ -61,17 +61,17 @@ def main() -> None:
     output.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.family": "DejaVu Serif", "font.size": 9})
     fig, axes = plt.subplots(2, 4, figsize=(7.25, 5.15), sharex=True)
-    colors = ("#1f77b4", "#ff7f0e", "#2ca02c", "#9467bd")
+    blue = "#1f5fa7"
     letters = "abcdefgh"
 
     for ax, letter, (code, name) in zip(axes.flat, letters, cfg.FAULTS):
         signal = load_representative_window(code, name, args.processed_root, args.condition)
-        for channel, (trace, color) in enumerate(zip(signal, colors)):
+        for channel, trace in enumerate(signal):
             scale = max(float(np.max(np.abs(trace))), 1e-8)
             normalized = trace / scale
             offset = 3 - channel
-            ax.plot(np.arange(len(trace)), normalized * 0.38 + offset, lw=0.45, color=color)
-            ax.text(-32, offset, f"CH{channel + 1}", ha="right", va="center", fontsize=5.8, color=color)
+            ax.plot(np.arange(len(trace)), normalized * 0.38 + offset, lw=0.45, color=blue)
+            ax.text(-32, offset, f"CH{channel + 1}", ha="right", va="center", fontsize=5.8, color=blue)
         ax.set_title(f"({letter}) {code}: {CLASS_TITLES[code]}", fontsize=7.8, pad=4)
         ax.set_xlim(0, cfg.WINDOW_SIZE - 1)
         ax.set_ylim(-0.65, 3.65)
