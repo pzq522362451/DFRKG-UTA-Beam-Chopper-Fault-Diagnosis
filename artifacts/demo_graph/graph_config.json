@@ -1,0 +1,26 @@
+{
+  "version": "FRKG_V2",
+  "run_name": "S1_S2_to_S3",
+  "graph_type": "llm",
+  "source_conditions": [
+    "S1",
+    "S2"
+  ],
+  "target_condition": "S3",
+  "target_data_used": false,
+  "fault_state_nodes_included": false,
+  "num_classes": 8,
+  "source_files": [
+    "/Users/ziqiang/Downloads/尹何齐/第一篇论文（斩波器）/Chooper_FRKG_Yin/frkg_v2_artifacts/structured/S1_R01/train_structured.jsonl",
+    "/Users/ziqiang/Downloads/尹何齐/第一篇论文（斩波器）/Chooper_FRKG_Yin/frkg_v2_artifacts/structured/S2_R01/train_structured.jsonl"
+  ],
+  "source_sha256": "ec4b7763f844159bcfcc3c2aa32ca6f56632b4ed68b15e8c8205f0c4c31ad401",
+  "samples": 1280,
+  "nodes_by_level": {
+    "evidence": 10,
+    "phenomenon": 7,
+    "mechanism": 8
+  },
+  "edges": 38,
+  "weighting": "source frequency × cross-source consistency"
+}

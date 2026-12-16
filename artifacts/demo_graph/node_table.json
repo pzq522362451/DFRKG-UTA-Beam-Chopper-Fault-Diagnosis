@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "name": "amplitude_modulation",
+    "level": "evidence",
+    "source_count": 451
+  },
+  {
+    "id": 1,
+    "name": "impulsive_event",
+    "level": "evidence",
+    "source_count": 847
+  },
+  {
+    "id": 2,
+    "name": "kurtosis_high",
+    "level": "evidence",
+    "source_count": 257
+  },
+  {
+    "id": 3,
+    "name": "nonstationarity",
+    "level": "evidence",
+    "source_count": 520
+  },
+  {
+    "id": 4,
+    "name": "p2p_high",
+    "level": "evidence",
+    "source_count": 0
+  },
+  {
+    "id": 5,
+    "name": "peak_high",
+    "level": "evidence",
+    "source_count": 0
+  },
+  {
+    "id": 6,
+    "name": "periodic_pattern",
+    "level": "evidence",
+    "source_count": 1073
+  },
+  {
+    "id": 7,
+    "name": "rms_high",
+    "level": "evidence",
+    "source_count": 0
+  },
+  {
+    "id": 8,
+    "name": "stable_low_energy",
+    "level": "evidence",
+    "source_count": 519
+  },
+  {
+    "id": 9,
+    "name": "weak_time_domain_evidence",
+    "level": "evidence",
+    "source_count": 550
+  },
+  {
+    "id": 10,
+    "name": "cage_instability",
+    "level": "phenomenon",
+    "source_count": 160
+  },
+  {
+    "id": 11,
+    "name": "crack_induced_impact",
+    "level": "phenomenon",
+    "source_count": 160
+  },
+  {
+    "id": 12,
+    "name": "distributed_moving_impacts",
+    "level": "phenomenon",
+    "source_count": 160
+  },
+  {
+    "id": 13,
+    "name": "extended_fixed_impact",
+    "level": "phenomenon",
+    "source_count": 160
+  },
+  {
+    "id": 14,
+    "name": "fixed_localized_impact",
+    "level": "phenomenon",
+    "source_count": 160
+  },
+  {
+    "id": 15,
+    "name": "moving_contact_impact",
+    "level": "phenomenon",
+    "source_count": 320
+  },
+  {
+    "id": 16,
+    "name": "stable_vibration",
+    "level": "phenomenon",
+    "source_count": 160
+  },
+  {
+    "id": 17,
+    "name": "cage_fracture_interaction",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 18,
+    "name": "extended_outer_race_material_loss",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 19,
+    "name": "healthy_contact",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 20,
+    "name": "localized_outer_race_contact",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 21,
+    "name": "outer_race_crack",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 22,
+    "name": "rolling_element_distributed_pitting",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 23,
+    "name": "rolling_element_localized_pitting",
+    "level": "mechanism",
+    "source_count": 160
+  },
+  {
+    "id": 24,
+    "name": "rolling_element_material_loss",
+    "level": "mechanism",
+    "source_count": 160
+  }
+]

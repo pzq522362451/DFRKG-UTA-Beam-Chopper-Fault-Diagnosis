@@ -1,0 +1,25 @@
+{
+  "description": "Compact demonstration subset of processed multichannel vibration windows.",
+  "shape_per_window": [
+    4,
+    1024
+  ],
+  "sampling_rate_hz": 20000,
+  "conditions": {
+    "S1": 200,
+    "S2": 400,
+    "S3": 600
+  },
+  "fault_classes": [
+    "A",
+    "B-4",
+    "D-4",
+    "E-3",
+    "F",
+    "J-5",
+    "K-1",
+    "L-2"
+  ],
+  "windows_per_class_per_split": 2,
+  "note": "This is not the full experimental dataset and must not be used to reproduce reported statistics."
+}

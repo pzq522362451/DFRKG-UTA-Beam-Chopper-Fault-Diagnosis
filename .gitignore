@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and local IDE files
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Non-released data and generated artifacts
+data/raw/
+data/processed/
+artifacts/llm_batches/
+artifacts/structured/
+artifacts/graphs/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# External model caches and local files
+local_models/
+cache/
+outputs/
+*.log
