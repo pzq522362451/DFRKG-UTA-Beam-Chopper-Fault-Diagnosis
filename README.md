@@ -4,7 +4,6 @@ Official implementation for **Dynamic Fault Reasoning Knowledge Graph Enabled Un
 
 DFRKG-UTA learns a lightweight diagnostic Student from labeled source-domain vibration signals and adapts it to an unlabeled target operating condition.  It combines a source-domain fault reasoning knowledge graph, sample-specific dynamic retrieval, and masked-target confidence-guided reasoning adaptation (MCRA).  The deployed Student does not require online large-language-model calls.
 
-![DFRKG-UTA framework](results/figures/framework.png)
 
 ## Highlights
 
